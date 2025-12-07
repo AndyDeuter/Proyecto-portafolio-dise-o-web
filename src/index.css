@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores principales */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-secondary: #8b5cf6;
+  --color-accent: #f59e0b;
+  
+  /* Colores de estado */
+  --color-success: #10b981;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  
+  /* Tipografía */
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+
